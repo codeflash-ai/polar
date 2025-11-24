@@ -42,7 +42,7 @@
     "@posthog/core": "^1.2.2",
     "@radix-ui/react-dropdown-menu": "^2.1.16",
     "@radix-ui/react-toast": "^1.2.15",
-    "@sentry/nextjs": "^10.18.0",
+    "@sentry/nextjs": "^10.27.0",
     "@shikijs/rehype": "^3.13.0",
     "@stripe/react-stripe-js": "^4.0.2",
     "@stripe/stripe-js": "^7.9.0",
